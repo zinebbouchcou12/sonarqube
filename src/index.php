@@ -7,3 +7,4 @@ function saluer(string $nom): string
 
 $nom = $_GET['nom'] ?? 'Etudiant';
 echo "<h1>" . saluer($nom) . "</h1>";
+echo "<p>TP sonarCloud</p>";
